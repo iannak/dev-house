@@ -1,6 +1,7 @@
 import express from 'express';
 import mongoose from 'mongoose';
 import routes from './routes';
+import cors from 'cors';
 
 class App{
 
@@ -17,6 +18,7 @@ class App{
   }
 
   middlewares(){
+    this.server.use(cors());
     this.server.use(express.json());
   }
 
