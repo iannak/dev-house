@@ -6,7 +6,7 @@ const ReserveSchema = new Schema({
     type: Schema.Types.ObjectId,
     ref: 'User'
   },
-  house: {
+  house:{
     type: Schema.Types.ObjectId,
     ref: 'House'
   }
